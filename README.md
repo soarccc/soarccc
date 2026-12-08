@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e8,50:ffafcc,100:e75480&height=180&section=header&text=Sara&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer&descAlignY=56&descSize=18" alt="Sara - Software Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e8,50:ffafcc,100:e75480&height=180&section=header&text=Sara&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer&descAlignY=56&descSize=18" alt="Sara - CE Student" />
 </p>
 
 ### About Me
 
-- 💻 Software developer focused on systems programming and backend development
+- 💻 Computer Engineering Student
 - 🔭 Currently working on: **
 - 🌱 Currently learning: **
 - 📫 Open to collaboration, internships, and interesting projects
